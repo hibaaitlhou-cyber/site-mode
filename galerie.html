@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galerie de mode Luxe et Tendances — collections, looks et inspirations mode de la saison 2025.">
+  <title>Luxe &amp; Tendances — Galerie</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Luxe<span>&amp;</span>Tendances</a>
+      <button class="burger" id="burger-btn" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html">Accueil</a>
+        <a href="tendances.html">Tendances</a>
+        <a href="marques.html">Grandes Marques</a>
+        <a href="galerie.html" class="active">Galerie</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <span class="label">Inspirations visuelles</span>
+    <h1>Galerie Mode</h1>
+    <p>Une sélection d'images inspirantes — podiums, street style et portraits de mode. Cliquez pour agrandir.</p>
+  </div>
+
+  <main>
+    <section class="section">
+
+      <!-- Grille galerie avec layout asymétrique -->
+      <div class="gallery-grid">
+
+        <figure class="gallery-item wide fade-in">
+          <img src="images/hero_fashion.jpg" alt="Défilé haute couture, modèle en robe du soir dorée sur podium">
+          <figcaption class="gallery-overlay">
+            <div>
+              <h3>Haute Couture</h3>
+              <p>Collection Printemps-Été 2025</p>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item fade-in">
+          <img src="images/minimalist.jpg" alt="Look minimaliste, ensemble blanc épuré dans un décor urbain">
+          <figcaption class="gallery-overlay">
+            <div>
+              <h3>Minimalisme Blanc</h3>
+              <p>Tendance Été 2025</p>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item fade-in">
+          <img src="images/streetstyle.jpg" alt="Look coloré street style avec vêtements aux couleurs vives">
+          <figcaption class="gallery-overlay">
+            <div>
+              <h3>Street Style Coloré</h3>
+              <p>Paris Fashion Week</p>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item fade-in">
+          <img src="images/accessoires.jpg" alt="Accessoires de luxe, sac à main noir et bijoux dorés">
+          <figcaption class="gallery-overlay">
+            <div>
+              <h3>Accessoires Luxe</h3>
+              <p>Cuirs et bijoux statement</p>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item wide fade-in">
+          <img src="images/durable.jpg" alt="Tailleur vert bouteille sur fond de jardin, mode féminine chic">
+          <figcaption class="gallery-overlay">
+            <div>
+              <h3>Mode Durable</h3>
+              <p>Matières naturelles &amp; bio</p>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item fade-in">
+          <img src="images/vuitton.jpg" alt="Manteau oversize en laine rouge, style parisien hivernal">
+          <figcaption class="gallery-overlay">
+            <div>
+              <h3>Le Grand Manteau</h3>
+              <p>Pièce maîtresse de la saison</p>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item fade-in">
+          <img src="images/chanel.jpg" alt="Robe de soirée dorée, glamour et élégance absolue">
+          <figcaption class="gallery-overlay">
+            <div>
+              <h3>Glamour Doré</h3>
+              <p>Robes de soirée Couture</p>
+            </div>
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- Section : Crédits -->
+    <section class="section fade-in">
+      <div class="section-title">
+        <span class="label">Droits et sources</span>
+        <h2>Crédits des visuels</h2>
+        <div class="divider"></div>
+      </div>
+
+      <blockquote cite="https://www.vogue.fr/">
+        « Les images de cette galerie sont des illustrations créées pour ce projet éducatif,
+        inspirées des visuels publiés par les grandes maisons de mode et les magazines
+        de référence comme Vogue, Elle et Harper's Bazaar. »
+        <cite>— Inspiré de <a href="https://www.vogue.fr/" target="_blank">Vogue France</a> et <a href="https://www.elle.fr/" target="_blank">Elle France</a></cite>
+      </blockquote>
+
+      <blockquote cite="https://www.harpersbazaar.com/">
+        « La photographie de mode est un art à part entière qui fusionne la vision créative
+        du photographe, la maîtrise du styliste et l'expressivité du modèle. »
+        <cite>— Harper's Bazaar, <a href="https://www.harpersbazaar.com/" target="_blank">harpersbazaar.com</a></cite>
+      </blockquote>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Fermer">&times;</button>
+    <img src="" alt="Visuel agrandi" id="lightbox-img">
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="index.html">Accueil</a>
+      <a href="tendances.html">Tendances</a>
+      <a href="marques.html">Grandes Marques</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p class="copyright">&copy; 2025 Luxe &amp; Tendances — Projet Programmation Web</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

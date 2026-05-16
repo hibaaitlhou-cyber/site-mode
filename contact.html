@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contactez l'équipe Luxe et Tendances — questions, collaborations, partenariats mode.">
+  <title>Luxe &amp; Tendances — Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Luxe<span>&amp;</span>Tendances</a>
+      <button class="burger" id="burger-btn" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html">Accueil</a>
+        <a href="tendances.html">Tendances</a>
+        <a href="marques.html">Grandes Marques</a>
+        <a href="galerie.html">Galerie</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <span class="label">Écrivez-nous</span>
+    <h1>Nous Contacter</h1>
+    <p>Une question, un partenariat ou une suggestion ? Nous serions ravis de vous lire.</p>
+  </div>
+
+  <main>
+
+    <!-- Formulaire de contact -->
+    <section class="section">
+      <div class="form-container fade-in">
+        <h2>Envoyez un message</h2>
+        <p class="form-subtitle">Notre équipe répond dans les 48h ouvrées.</p>
+
+        <form id="contact-form" novalidate>
+
+          <div class="form-group">
+            <label for="contact-name">Votre nom</label>
+            <input type="text" id="contact-name" name="name" placeholder="Prénom Nom" required>
+            <p class="error-msg"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-email">Adresse email</label>
+            <input type="email" id="contact-email" name="email" placeholder="exemple@email.com" required>
+            <p class="error-msg"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-subject">Sujet</label>
+            <select id="contact-subject" name="subject">
+              <option value="question">Question générale</option>
+              <option value="collaboration">Collaboration / Partenariat</option>
+              <option value="presse">Demande presse</option>
+              <option value="suggestion">Suggestion éditoriale</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-message">Votre message</label>
+            <textarea id="contact-message" name="message" placeholder="Décrivez votre demande..." required></textarea>
+            <p class="error-msg"></p>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-dark">Envoyer le message</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Section : Sources et crédits du site -->
+    <div class="section-alt">
+      <div class="section fade-in">
+        <div class="section-title">
+          <span class="label">Transparence</span>
+          <h2>Sources &amp; Références</h2>
+          <p>Voici les sources utilisées pour les contenus textuels et visuels de ce site.</p>
+          <div class="divider"></div>
+        </div>
+
+        <blockquote cite="https://www.vogue.fr/">
+          « Les informations sur les tendances mode proviennent principalement des
+          publications de référence Vogue France et International, ainsi que des
+          comptes-rendus des semaines de mode internationales. »
+          <cite>— Vogue France, <a href="https://www.vogue.fr/" target="_blank">vogue.fr</a></cite>
+        </blockquote>
+
+        <blockquote cite="https://www.elle.fr/">
+          « Les données sur les couleurs de la saison s'appuient sur les rapports
+          de tendances publiés par Elle France et l'Institut Pantone Color Institute. »
+          <cite>— Elle France &amp; Pantone, <a href="https://www.elle.fr/" target="_blank">elle.fr</a> / <a href="https://www.pantone.com/" target="_blank">pantone.com</a></cite>
+        </blockquote>
+
+        <blockquote cite="https://www.lefigaro.fr/mode">
+          « Les informations historiques sur les grandes maisons de mode sont issues
+          des archives officielles des maisons concernées et du Figaro Mode. »
+          <cite>— Le Figaro Mode, <a href="https://www.lefigaro.fr/mode" target="_blank">lefigaro.fr</a></cite>
+        </blockquote>
+
+        <!-- Tableau des crédits images -->
+        <table class="info-table" style="margin-top:2rem;">
+          <thead>
+            <tr>
+              <th>Fichier image</th>
+              <th>Contenu représenté</th>
+              <th>Crédit / Source</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>hero_bg.png</td>
+              <td>Fond héro / défilé</td>
+              <td>Illustration générée pour projet éducatif</td>
+            </tr>
+            <tr>
+              <td>exoplanet.png</td>
+              <td>Tendance minimaliste / Chanel</td>
+              <td>Illustration générée pour projet éducatif</td>
+            </tr>
+            <tr>
+              <td>nebula.png</td>
+              <td>Street style coloré / Dior</td>
+              <td>Illustration générée pour projet éducatif</td>
+            </tr>
+            <tr>
+              <td>blackhole.png</td>
+              <td>Accessoires luxe</td>
+              <td>Illustration générée pour projet éducatif</td>
+            </tr>
+            <tr>
+              <td>planet_kepler.png</td>
+              <td>Mode durable / Louis Vuitton</td>
+              <td>Illustration générée pour projet éducatif</td>
+            </tr>
+            <tr>
+              <td>planet_trappist.png</td>
+              <td>Grand manteau / Galerie</td>
+              <td>Illustration générée pour projet éducatif</td>
+            </tr>
+            <tr>
+              <td>supernova.png</td>
+              <td>Robe de soirée / Galerie</td>
+              <td>Illustration générée pour projet éducatif</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="index.html">Accueil</a>
+      <a href="tendances.html">Tendances</a>
+      <a href="marques.html">Grandes Marques</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p class="copyright">&copy; 2025 Luxe &amp; Tendances — Projet Programmation Web</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
